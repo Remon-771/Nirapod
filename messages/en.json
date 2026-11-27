@@ -1,0 +1,1193 @@
+{
+  "app": {
+    "name": "Nirapod",
+    "tagline": "Your Health, Our Priority",
+    "description": "One camera, four protections: diabetes companion, private skin screening, medicine safety and emergency support."
+  },
+  "nav": {
+    "home": "Home",
+    "diabetes": "Diabetes",
+    "skin": "Skin",
+    "medicine": "Medicine",
+    "emergency": "Emergency",
+    "settings": "Settings",
+    "about": "About",
+    "back": "Back to home",
+    "main": "Main navigation",
+    "assistant": "Assistant"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "বাংলা"
+  },
+  "emergency": {
+    "button": "Emergency 999",
+    "buttonLabel": "Emergency help — open emergency page",
+    "title": "Emergency Support",
+    "intro": "If someone may be in danger, call 999 now.",
+    "about999": "999 is Bangladesh's national emergency number. It connects you to police, fire service and ambulance providers.",
+    "cost": "Calling 999 is free. Ambulance services may charge a fee.",
+    "call999": "Call 999",
+    "shareLocation": "Share my location",
+    "locationSharing": "Getting your location…",
+    "locationReady": "Your location link:",
+    "locationError": "Could not get your location. Please tell the operator where you are.",
+    "shareAgain": "Share link",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied. Paste it in a message.",
+    "shareText": "I need help. My location:",
+    "nearbyHospitals": "Nearby hospitals",
+    "nearbyHospitalsHint": "Opens a map search. Share your location first for better results.",
+    "checklistTitle": "Is any of these happening now?",
+    "checklistHint": "Tap every sign you see. Any one of them means: call 999.",
+    "groups": {
+      "heart": "Heart",
+      "stroke": "Stroke signs (FAST)",
+      "breathing": "Breathing",
+      "consciousness": "Consciousness",
+      "bleeding": "Bleeding",
+      "glucose": "Blood sugar"
+    },
+    "strokeTime": "T = Time: note when the signs started and call 999 at once.",
+    "signs": {
+      "chestPain": {
+        "label": "Chest pain or pressure",
+        "hint": "May spread to the arm, jaw or back, or come with sweating."
+      },
+      "strokeFace": {
+        "label": "F — Face drooping on one side",
+        "hint": "Ask them to smile. Is one side of the face drooping?"
+      },
+      "strokeArm": {
+        "label": "A — Arm or leg weak on one side",
+        "hint": "Ask them to raise both arms. Does one drift down?"
+      },
+      "strokeSpeech": {
+        "label": "S — Speech slurred or strange",
+        "hint": "Ask them to repeat a simple sentence."
+      },
+      "breathing": {
+        "label": "Severe difficulty breathing",
+        "hint": "Cannot speak in full sentences, or lips turning blue."
+      },
+      "unconscious": {
+        "label": "Unconscious or not responding",
+        "hint": "Does not wake up or answer when you speak or tap them."
+      },
+      "bleeding": {
+        "label": "Heavy bleeding that will not stop",
+        "hint": "Keeps bleeding even with firm pressure."
+      },
+      "lowGlucose": {
+        "label": "Blood sugar below {mmol, number} mmol/L ({mgdl, number} mg/dL)",
+        "hint": "Or shaking, sweating and confusion in a person with diabetes."
+      }
+    },
+    "selectedCount": "{count, plural, one {# sign selected} other {# signs selected}}",
+    "alert": {
+      "title": "Possible emergency — call 999 now",
+      "youSelected": "Signs you selected:",
+      "close": "Back to checklist",
+      "reopen": "Show emergency help"
+    },
+    "advice": {
+      "noteTime": "Note the time the stroke signs started and tell the doctor.",
+      "sweetIfAwake": "If the person is awake and can swallow, give something sweet now (juice, sugar or glucose).",
+      "nothingByMouth": "Do not give food or drink to someone who is unconscious."
+    },
+    "free": "This Nirapod feature is always free to use."
+  },
+  "home": {
+    "cameraButton": "Take a photo",
+    "cameraHint": "Photograph a plate of food, a skin problem, or a medicine pack or prescription.",
+    "modulesTitle": "What would you like to check?",
+    "cards": {
+      "diabetes": {
+        "title": "Diabetes Companion",
+        "desc": "Photo of your plate → green, amber or red signal for your meal."
+      },
+      "skin": {
+        "title": "Private Skin Screening",
+        "desc": "Check for possible scabies. Your photo never leaves this phone."
+      },
+      "medicine": {
+        "title": "Medicine Safety",
+        "desc": "Understand prescriptions and reports, check expiry and find cheaper same-generic brands."
+      },
+      "emergency": {
+        "title": "Emergency Support",
+        "desc": "Danger signs, one tap to call 999, share your location."
+      },
+      "assistant": {
+        "title": "Nirapod Assistant",
+        "desc": "Ask about a medicine, or send a photo of a pack, prescription or report."
+      }
+    }
+  },
+  "camera": {
+    "selected": "Photo selected: {name}",
+    "livePreview": "Live camera preview",
+    "startPreview": "Start live camera",
+    "stopPreview": "Stop camera",
+    "previewUnavailable": "Live preview is not available on this device. Use the buttons above instead.",
+    "takePhoto": "Take photo",
+    "gallery": "Choose from gallery",
+    "dropHint": "Or drag an image here, or paste it (Ctrl+V)",
+    "dropZone": "Photo drop area",
+    "unsupported": "This photo cannot be opened here (for example HEIC). Please choose a JPG or PNG photo.",
+    "notImage": "This file is not a photo. Please choose a JPG or PNG photo.",
+    "tooLarge": "This file is too large. Please choose a smaller photo (JPG or PNG).",
+    "empty": "This file is empty. Please choose a JPG or PNG photo.",
+    "checking": "Opening photo…"
+  },
+  "model": {
+    "notLoaded": "Model not loaded yet. This feature will work once the model is added.",
+    "notSure": "Not sure — please see a doctor",
+    "confidence": "Confidence: {value}%",
+    "checking": "Checking the model…",
+    "downloadHint": "The model is downloaded to this phone once. After that it works without internet.",
+    "download": "Download the model ({size} MB)",
+    "downloadUnknown": "Download the model",
+    "loading": "Loading the model… {percent}% ({loaded} of {total} MB)",
+    "loadingBytes": "Loading the model… {loaded} MB",
+    "ready": "Model ready (version {version}, {classes} types)."
+  },
+  "diabetes": {
+    "title": "Diabetes Companion",
+    "intro": "Take a photo of your plate. Nirapod will try to recognise the food, estimate the portion and show a green, amber or red signal.",
+    "trial": "Free for 7 weeks from first use.",
+    "lowSugarTitle": "Blood sugar below 3.9 mmol/L (70 mg/dL)?",
+    "lowSugarBody": "Take something sweet now (juice, sugar or glucose). If you feel confused or faint, call 999.",
+    "disclaimer": "This is guidance, not a diagnosis. Never stop, start or change any medicine or insulin dose on your own — ask your doctor or pharmacist.",
+    "foods": {
+      "chaa": "Tea",
+      "chola": "Chickpeas (chola)",
+      "chop": "Chop (fried)",
+      "daal": "Dal",
+      "egg": "Egg",
+      "fish": "Fish",
+      "mashed_potato": "Mashed potato (bhorta)",
+      "matha": "Matha (buttermilk)",
+      "meat": "Meat",
+      "puri": "Puri",
+      "rice": "Rice",
+      "ruti": "Ruti",
+      "salad": "Salad",
+      "singara": "Singara",
+      "vegetable": "Vegetables",
+      "vegetable_roll": "Vegetable roll"
+    },
+    "tabs": {
+      "meal": "Meal",
+      "glucose": "Sugar",
+      "patterns": "My patterns",
+      "medicines": "Medicines",
+      "care": "Care",
+      "more": "More"
+    },
+    "onboarding": {
+      "title": "Set up the Diabetes Companion",
+      "intro": "A few questions, once. Everything stays on this phone.",
+      "proofTitle": "Photo of your prescription",
+      "proofHint": "As proof that a doctor diagnosed diabetes. It is kept only on this phone and never uploaded.",
+      "proofSaved": "Prescription photo saved on this phone.",
+      "proofNeeded": "Please add a photo of your prescription.",
+      "unit": "Blood sugar unit",
+      "fasting": "Your latest fasting blood sugar ({unit})",
+      "hba1c": "Your latest HbA1c in % (optional)",
+      "plate": "Your usual plate size (across, in cm)",
+      "plateHint": "Measure across your usual plate once. Most dinner plates are about 26 cm.",
+      "invalid": "Please check this number.",
+      "start": "Start",
+      "demo": "Use the demo profile",
+      "levelTitle": "Your starting level",
+      "levelNote": "Based only on what you entered. It sets how strict the meal signals are. Your doctor knows best.",
+      "continue": "Continue",
+      "demoData": "Use the demo profile with two weeks of sample data"
+    },
+    "level": {
+      "good": "Good control",
+      "fair": "Fair control",
+      "poor": "Needs attention"
+    },
+    "meal": {
+      "title": "Check a meal",
+      "hint": "Take the photo from above, with the plate filling the photo.",
+      "takePhoto": "Photograph your plate",
+      "samples": "Demo plates",
+      "sample": "Sample plate {n}",
+      "analysing": "Recognising food on this phone…",
+      "noFood": "No food recognised. Please add the foods yourself below.",
+      "noModel": "To check meals from a photo, download the food model above. You can also add foods by hand below.",
+      "privacy": "The photo is checked on this phone only and is not saved.",
+      "confirmTitle": "Check the amounts",
+      "confirmHint": "For each food tap less, about right or more. Add anything the app missed.",
+      "notSure": "Not sure — what is this?",
+      "choose": "Choose a food",
+      "confidence": "{value}% sure",
+      "less": "Less",
+      "right": "About right",
+      "more": "More",
+      "remove": "Remove",
+      "amount": "about {grams} g · {carbs} g carbs",
+      "addMissed": "Add a food the app missed",
+      "food": "Food",
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large",
+      "add": "Add",
+      "total": "Total: about {carbs} g carbs",
+      "confirm": "This is my meal",
+      "empty": "No foods yet.",
+      "change": "Change food",
+      "quickAdd": "Often missed:",
+      "stapleHint": "No rice, ruti or puri found. If your plate has some, add it below — the app can miss rice."
+    },
+    "signal": {
+      "green": "Green — a good balance for you",
+      "amber": "Amber — more carbs than your target",
+      "red": "Red — a lot of carbs for you",
+      "carbs": "About {carbs} g carbs",
+      "stricter": "Your 2-hour sugar after {food} meals was often high, so this signal is one step stricter for you.",
+      "relaxed": "Your 2-hour sugar after {food} meals was usually in range, so this signal is one step softer for you.",
+      "estimate": "Carbs are estimated from the photo and can be off. This is guidance about the meal only.",
+      "saved": "Meal saved. We will ask for your 2-hour sugar at {time}.",
+      "again": "Check another meal"
+    },
+    "suggestions": {
+      "walkAfter": "Good choice. A 10–15 minute walk after eating helps your body use the sugar.",
+      "riceHalf": "Next time, try about half the rice and fill the space with vegetables, salad or dal.",
+      "breadFewer": "Try one fewer ruti or puri, and add vegetables or an egg.",
+      "friedSnack": "Fried snacks have a lot of carbs. Keep them small or share one.",
+      "drinkLessSugar": "Try your tea or drink with less sugar, or none.",
+      "smallerStarch": "Take a smaller portion of this, and add salad or vegetables.",
+      "addVegetables": "Add more vegetables or salad, and keep starchy foods to a smaller portion."
+    },
+    "glucose": {
+      "title": "Blood sugar",
+      "add": "Add a reading",
+      "value": "Reading ({unit})",
+      "kind": "When was it taken?",
+      "kinds": {
+        "fasting": "Fasting",
+        "beforeMeal": "Before a meal",
+        "twoHour": "2 hours after a meal",
+        "random": "Other time"
+      },
+      "save": "Save reading",
+      "saved": "Saved.",
+      "invalid": "Please check this number.",
+      "due": "Your 2-hour sugar after the meal at {time} is due.",
+      "enterNow": "Enter it now",
+      "recent": "Recent readings",
+      "none": "No readings yet.",
+      "low": "Low",
+      "high": "High",
+      "lowTitle": "Low blood sugar",
+      "lowBody": "Take something sweet now (juice, sugar or glucose). If the person is confused, very drowsy or unconscious, call 999.",
+      "lowLink": "Open emergency help"
+    },
+    "patterns": {
+      "title": "Your food patterns",
+      "intro": "From your 2-hour readings after meals, by the food that gave the most carbs. A food's signal changes after {min} readings.",
+      "line": "{food}: {n, plural, one {# reading} other {# readings}}, 2-hour average {avg} {unit}",
+      "stricter": "Signal one step stricter",
+      "relaxed": "Signal one step softer",
+      "collecting": "{left, plural, one {# more reading needed} other {# more readings needed}}",
+      "noChange": "No change to the signal",
+      "none": "No patterns yet. Enter your 2-hour sugar after meals to see them."
+    },
+    "trialLeft": "Free trial: {days, plural, one {# day} other {# days}} left",
+    "credit": "Nutrition values: FoodNetBD (CC BY 4.0). Portions are estimates.",
+    "medicines": {
+      "title": "My medicines",
+      "intro": "Reminders follow your prescription exactly as written. Nirapod never changes your medicines.",
+      "none": "No medicines yet. Add them from a checked prescription (Medicine page) or by hand.",
+      "today": "Today",
+      "noDosesToday": "No doses scheduled today.",
+      "taken": "Taken",
+      "missed": "Missed",
+      "markedTaken": "Marked as taken",
+      "markedMissed": "Marked as missed",
+      "missedAdvice": "Ask your doctor or pharmacist what to do. Do not take an extra dose on your own.",
+      "asNeeded": "Take as needed (no reminders)",
+      "times": "Reminder times",
+      "adherence": "Last {days} days: taken {taken} of {scheduled} doses ({percent}%)",
+      "adherenceNone": "No doses due yet.",
+      "stop": "Stop reminders",
+      "addTitle": "Add a medicine by hand",
+      "brand": "Medicine name",
+      "strength": "Strength",
+      "frequency": "How often, as written (e.g. 1+0+1)",
+      "duration": "For how long (e.g. 30 days)",
+      "notRecognised": "Set the reminder times below.",
+      "addTime": "Add a time",
+      "save": "Save medicine",
+      "fromPrescription": "From prescription",
+      "manual": "Added by hand",
+      "imported": "{count, plural, one {# medicine added to reminders.} other {# medicines added to reminders.}}",
+      "addFromRx": "Add these medicines to my reminders (Diabetes Companion)"
+    },
+    "care": {
+      "remindersTitle": "Reminders",
+      "remindersNote": "Reminders appear while Nirapod is open on your phone (or in the background where the phone allows).",
+      "notifyOn": "Notifications are on.",
+      "notifyOff": "Notifications are off; reminders show inside the app.",
+      "notifyAsk": "Turn on notifications",
+      "notifyBlocked": "Notifications are blocked in the phone settings; reminders show inside the app.",
+      "mealReminders": "Meal-time reminders",
+      "breakfast": "Breakfast",
+      "lunch": "Lunch",
+      "dinner": "Dinner",
+      "walk": "Remind me to take a short walk after meals",
+      "medicineReminders": "Medicine reminders",
+      "checkupReminders": "Check-up reminders",
+      "checkupsTitle": "Check-ups",
+      "checkupsNote": "Usual intervals for diabetes care. Your doctor may advise different ones.",
+      "every": "Every",
+      "months": "{n, plural, one {# month} other {# months}}",
+      "lastDone": "Last done",
+      "never": "Not yet recorded",
+      "nextDue": "Next due {date}",
+      "dueNow": "Due now",
+      "markDone": "Done today"
+    },
+    "checkups": {
+      "hba1c": "HbA1c test",
+      "eye": "Eye check",
+      "foot": "Foot check",
+      "kidney": "Kidney test (urine and blood)"
+    },
+    "reminder": {
+      "meal": "Time for {meal}. Take a photo of your plate to check it.",
+      "walk": "A short walk now? 10–15 minutes after eating helps.",
+      "medicine": "Medicine time: {brand} ({instructions}). Mark it in Diabetes → Medicines.",
+      "checkup": "{type} is due.",
+      "dismiss": "OK",
+      "open": "Open"
+    },
+    "chart": {
+      "title": "Blood sugar log",
+      "week": "7 days",
+      "month": "30 days",
+      "label": "Blood sugar readings over {days} days. {count} readings, {lows} low, {highs} high.",
+      "range": "Target range",
+      "low": "Low (below 3.9 mmol/L)",
+      "high": "High",
+      "average": "Average {value}",
+      "inRange": "{percent}% in range",
+      "lows": "{count, plural, one {# low reading} other {# low readings}}",
+      "highs": "{count, plural, one {# high reading} other {# high readings}}",
+      "empty": "No readings in this period."
+    },
+    "more": {
+      "reportTitle": "Doctor visit report",
+      "reportHint": "One page with the last 30 days: sugar readings, meal signals, medicines taken and check-ups. Print it or save it as PDF.",
+      "openReport": "Open the report",
+      "familyTitle": "Family",
+      "familyHint": "Keep a second person's diabetes data on this phone, separately.",
+      "me": "Me",
+      "active": "Showing",
+      "switch": "Show",
+      "addPerson": "Add a family member",
+      "name": "Name",
+      "relation": "Relation (e.g. mother)",
+      "add": "Add",
+      "shareTitle": "Share a weekly summary",
+      "shareHint": "Sends text only (no photos) through WhatsApp, SMS or any app you choose.",
+      "share": "Share weekly summary",
+      "copied": "Summary copied. Paste it in a message."
+    },
+    "summary": {
+      "heading": "Nirapod weekly summary {name}",
+      "glucose": "Blood sugar: {count} readings, average {average}, {inRange}% in range.",
+      "lows": "Low readings: {count}.",
+      "highs": "High readings: {count}.",
+      "noGlucose": "No blood sugar readings this week.",
+      "meals": "Meals checked: {count} (green {green}, amber {amber}, red {red}).",
+      "medicine": "{brand}: taken {taken} of {scheduled} doses.",
+      "footer": "Sent from Nirapod. Guidance only, not a diagnosis."
+    },
+    "report": {
+      "title": "Diabetes report for the doctor",
+      "period": "{from} to {to}",
+      "person": "Name",
+      "print": "Print or save as PDF",
+      "back": "Back to Diabetes Companion",
+      "baseline": "At setup",
+      "fasting": "Fasting sugar {value}",
+      "hba1c": "HbA1c {value}%",
+      "glucose": "Blood sugar (last 30 days)",
+      "readings": "Readings",
+      "average": "Average",
+      "lowest": "Lowest",
+      "highest": "Highest",
+      "inRange": "In range",
+      "byKind": "Average by time",
+      "lowsHighs": "Low readings (below 3.9 mmol/L): {lows} · High readings: {highs}",
+      "table": "All readings",
+      "date": "Date",
+      "when": "When",
+      "value": "Value",
+      "meals": "Meals checked",
+      "mealCounts": "{count} meals · green {green} · amber {amber} · red {red} · average {carbs} g carbs",
+      "medicines": "Medicines (as prescribed) and doses marked",
+      "medicine": "Medicine",
+      "instructions": "Prescribed",
+      "taken": "Taken",
+      "missed": "Missed",
+      "unmarked": "Not marked",
+      "checkups": "Check-ups",
+      "checkup": "Check-up",
+      "lastDone": "Last done",
+      "nextDue": "Next due",
+      "none": "None recorded.",
+      "footer": "Made by Nirapod from data the patient entered on their phone. Food carbs are estimates from photos. This report is not a diagnosis."
+    },
+    "premium": {
+      "title": "Nirapod Premium",
+      "trialEnded": "Your 7-week free trial of the Diabetes Companion has ended.",
+      "intro": "Premium is not available yet. Our main Premium idea is the Family Plan.",
+      "soon": "Coming soon",
+      "soonList": {
+        "ramadan": "Ramadan mode",
+        "voice": "Voice guidance in Bangla",
+        "doctor": "Online doctor consultation"
+      },
+      "subscribe": "Coming soon",
+      "free": "The plate signal, blood sugar readings, low-sugar help and Emergency stay free.",
+      "family": "See the Family Plan preview"
+    }
+  },
+  "skin": {
+    "title": "Private Skin Screening",
+    "intro": "Take a clear photo of the skin area in good light. Nirapod will show how likely it may be scabies, with a confidence value.",
+    "privacy": "Your skin photo is checked on this phone only. It is never uploaded.",
+    "disclaimer": "This is a screening aid, not a diagnosis. If you are worried, please see a doctor."
+  },
+  "medicine": {
+    "title": "Medicine Safety",
+    "intro": "Take photos of a prescription, a test report or a medicine pack. Nirapod will explain it in plain language and check expiry, duplicates and interactions.",
+    "packaging": "Nirapod only lists suspicious signs on packaging. It cannot verify where a medicine came from.",
+    "disclaimer": "Do not stop or change any medicine on your own. Ask your doctor or pharmacist.",
+    "pharmacist": "Confirm with your pharmacist.",
+    "scan": {
+      "title": "Scan a medicine pack",
+      "hint": "Take a clear, flat photo of the side of the pack with the name, batch number and dates.",
+      "takePhoto": "Photograph the pack",
+      "orType": "Or type the brand name",
+      "searchPlaceholder": "e.g. Napa",
+      "search": "Search",
+      "demoTitle": "Demo samples",
+      "demoOk": "Sample pack",
+      "demoCheck": "Sample pack with problems",
+      "steps": {
+        "checking": "Checking photo quality…",
+        "reading": "Reading the pack on this phone… {percent}%",
+        "looking": "Looking up the medicine…",
+        "readingAi": "Reading the pack…",
+        "identifying": "Checking the medicine list…"
+      },
+      "quality": {
+        "title": "This photo may be hard to read",
+        "tooSmall": "The photo is too small.",
+        "tooDark": "The photo is too dark. Move to better light.",
+        "tooBright": "The photo is too bright or has glare. Tilt the pack away from the light.",
+        "blurry": "The photo looks blurred. Hold the phone steady and tap to focus.",
+        "retake": "Retake photo",
+        "continue": "Continue anyway"
+      },
+      "privacy": "The photo is read on this phone, or by an AI service if you agree. Medicine packs carry no personal details, and nothing is stored.",
+      "confirm": {
+        "title": "Which medicine is this?",
+        "readAs": "We read: {words}",
+        "nothingRead": "We could not read a brand name. Please type it.",
+        "choose": "Choose the brand, strength and form printed on your pack.",
+        "notListed": "Not in the list? Type the brand name:",
+        "noMatch": "No medicine found for “{query}”. Check the spelling.",
+        "use": "This is my medicine"
+      },
+      "result": {
+        "whatItIs": "What it is",
+        "generic": "Generic name",
+        "strengthForm": "Strength and form",
+        "manufacturer": "Manufacturer",
+        "drugClass": "Type of medicine",
+        "usedFor": "Commonly used for",
+        "usedForNote": "From the medicine database (English).",
+        "expiry": "Expiry",
+        "expiryOk": "OK until {date}",
+        "expiresSoon": "Expires within {months, plural, one {# month} other {# months}}",
+        "expired": "Expired",
+        "expiryUnknown": "Expiry date not readable — please check the pack",
+        "signsTitle": "Suspicious signs",
+        "signsFound": "{count, plural, one {# suspicious sign found:} other {# suspicious signs found:}}",
+        "noSigns": "No suspicious signs found",
+        "signsNote": "These are things to check, not a judgement about the medicine. If you are worried, show the pack to your pharmacist. Do not stop any medicine on your own.",
+        "signs": {
+          "brandSpelling": "The brand name on the pack (“{printed}”) is spelled differently from the registered name “{expected}”. This can also be a reading error, so please look at the pack yourself.",
+          "manufacturerSpelling": "The company name on the pack (“{printed}”) is spelled differently from “{expected}”. This can also be a reading error, so please look at the pack yourself.",
+          "missingBatch": "No batch number found on the pack.",
+          "expiryBeforeManufacture": "The expiry date ({exp}) is not after the manufacture date ({mfg}).",
+          "expired": "The expiry date ({exp}) has passed.",
+          "priceFarBelow": "The printed price ({printed} each) is far below the usual price ({usual} each)."
+        },
+        "alternativesTitle": "Cheaper brands with the same medicine",
+        "alternativesHint": "Same generic, same strength and same form.",
+        "noCheaper": "No cheaper brand with the same generic, strength and form was found.",
+        "notComparable": {
+          "generic_unknown": "We cannot compare prices because the generic name is missing in the database.",
+          "strength_unknown": "We cannot compare prices because the strength is missing in the database.",
+          "price_unknown": "We cannot compare prices because this brand has no price in the database."
+        },
+        "priceEach": "{price} {unit, select, piece {each} ml {per ml} g {per g} dose {per dose} other {}}",
+        "pharmacist": "Confirm with your pharmacist.",
+        "pricesNote": "Prices are approximate. They come from a public medicine database last updated in {date}, so today's prices may be higher.",
+        "readTitle": "What we read on the pack",
+        "batch": "Batch",
+        "mfg": "Manufactured",
+        "exp": "Expiry",
+        "printedPrice": "Printed price",
+        "registration": "Registration no.",
+        "notFound": "Not found",
+        "scanAnother": "Scan another pack",
+        "expiryDate": "Expiry date on the pack: {date}",
+        "expiredAdvice": "Do not use it without asking your pharmacist.",
+        "expiryNoMedicine": "Expiry"
+      },
+      "errors": {
+        "ocr": "Could not read the photo. Please try again with a clearer photo.",
+        "offline": "Looking up a medicine needs internet. The photo was read on your phone; please connect and try again.",
+        "dataMissing": "The medicine database is not available yet.",
+        "generic": "Something went wrong. Please try again."
+      },
+      "consent": "The photo will be sent to an AI service to read the pack. Medicine packs carry no personal details, and nothing is stored.",
+      "consentContinue": "Continue",
+      "consentLocal": "Read on this phone instead",
+      "aiFallback": "AI reading unavailable right now — read on the phone instead",
+      "notSure": {
+        "title": "Not sure which medicine this is",
+        "hint": "Choose the medicine printed on your pack, or type its name. Nothing else is shown until you choose.",
+        "pick": "This is my medicine",
+        "typeName": "Type the name"
+      },
+      "notFound": {
+        "title": "This medicine is not in our medicine list",
+        "hint": "No medicine in the database matches this pack, so we cannot say which medicine it is. The expiry check below still applies. You can also type the name."
+      },
+      "change": "Not this medicine? Choose another",
+      "back": {
+        "add": "Add back/side of the pack",
+        "hint": "The expiry date is often printed on the back or side.",
+        "added": "Back/side of the pack added."
+      },
+      "unreadable": {
+        "title": "We couldn't read this pack. Try a clearer photo or type the name",
+        "tipsTitle": "Tips for a readable photo:",
+        "tips": {
+          "glare": "Shiny foil strips reflect light: tilt the strip until the glare is gone, or shade it with your hand.",
+          "box": "Photograph the printed box instead, if it is at hand — it is much easier to read than the foil strip.",
+          "steady": "Hold the phone steady and close enough that the name fills most of the photo; tap to focus.",
+          "light": "Use daylight or a bright room; avoid the flash, which causes glare."
+        }
+      }
+    },
+    "explain": {
+      "title": "Understand a report and prescription",
+      "intro": "Add a printed test report, a prescription, or both. Nirapod checks them and explains what they show in plain language.",
+      "aiOn": "Handwriting reading is available ({provider}).",
+      "aiOff": "Handwriting reading is not set up on this app yet. You can type the medicines (suggestions from the medicine list appear as you type) or let this phone find names on a printed prescription. Explanations use a standard template.",
+      "demoTitle": "Demo samples",
+      "demoReport": "Sample report",
+      "demoPrescription": "Sample prescription",
+      "report": {
+        "title": "1. Test report (printed)",
+        "add": "Photograph the report",
+        "reading": "Reading the report on this phone… {percent}%",
+        "found": "Values found — please check them against the report",
+        "noneFound": "No test values found. Try a clearer, flat photo of the results table.",
+        "test": "Test",
+        "value": "Result",
+        "range": "Range",
+        "high": "Above range",
+        "low": "Below range",
+        "normal": "In range",
+        "unknown": "No range",
+        "fallback": "usual range",
+        "remove": "Remove",
+        "lowGlucose": "A blood sugar value is below 3.9 mmol/L (70 mg/dL). If the person feels unwell, shaky or confused, give something sweet now and call 999 if needed.",
+        "repaired": "range read as {range} — please check it against the report",
+        "suspect": "Range unclear — please check it against the report",
+        "edit": "Edit",
+        "save": "Save",
+        "rangeInput": "Range (e.g. 3.9 - 5.6)"
+      },
+      "rx": {
+        "title": "2. Prescription",
+        "add": "Photograph the prescription",
+        "cropTitle": "Hide personal details",
+        "cropHint": "The top part (patient name, phone, address) is cut off before anything is sent. Move the slider until the top part is hidden.",
+        "cropSlider": "Part to cut off from the top: {percent}%",
+        "preview": "Only this part will be sent:",
+        "send": "Read the handwriting",
+        "sending": "Reading the handwriting…",
+        "privacy": "Only the cut photo is sent, and nothing is stored on the server.",
+        "notAvailable": "Reading handwriting is not available right now (no AI key is set up). Please type or pick each medicine below.",
+        "failed": "Could not read the handwriting. Please type or pick each medicine below.",
+        "demoLines": "Demo: sample lines for this prescription (not read by AI). Check each one as you would a real reading.",
+        "readByAi": "Read by AI from the photo. Check every line against the prescription.",
+        "linesTitle": "Medicines on the prescription",
+        "noLines": "No medicines yet.",
+        "addLine": "Add a medicine",
+        "medicine": "Medicine",
+        "strength": "Strength",
+        "frequency": "How often",
+        "duration": "How long",
+        "diagnosis": "Diagnosis written by the doctor (if any)",
+        "confidence": "Reading confidence: {value}%",
+        "unclear": "Unclear — please check carefully",
+        "match": "Medicine in the database",
+        "matchSearch": "Search the medicine list",
+        "noMatch": "Not found in the medicine list. It will not be checked.",
+        "pick": "Choose",
+        "confirm": "Confirm this line",
+        "confirmed": "Confirmed",
+        "edit": "Edit",
+        "remove": "Remove",
+        "mustConfirm": "{count, plural, one {Confirm or remove # more line to continue.} other {Confirm or remove # more lines to continue.}}",
+        "consent": "The photo will be sent to an AI service to read the handwriting. Names and phone numbers are removed first.",
+        "consentContinue": "Continue",
+        "consentType": "Type instead",
+        "typeInstead": "Nothing was sent. Type the medicines below (suggestions appear as you type), or find names on this phone.",
+        "ocr": "Find medicine names on this phone",
+        "ocrHint": "No AI service: this phone reads printed or clearly written lines and suggests the closest medicine names.",
+        "ocrReading": "Reading on this phone… {percent}%",
+        "ocrTitle": "Possible medicines found — check each one",
+        "ocrRead": "Read: {text}",
+        "ocrPossible": "Possible match: {name}",
+        "ocrNoMatch": "No close match in the medicine list",
+        "ocrAdd": "Add to check",
+        "ocrAddAll": "Add all to check",
+        "ocrAdded": "Added",
+        "ocrNone": "No medicine lines found on the photo. Please type the medicines instead.",
+        "ocrNote": "Suggestions only. Confirm or edit every line before it is used.",
+        "suggestions": "Suggestions from the medicine list",
+        "kind": {
+          "brand": "brand",
+          "generic": "generic"
+        },
+        "genericOnly": "generic name (no brand chosen)"
+      },
+      "results": {
+        "check": "Check and explain",
+        "title": "3. What this means",
+        "diagnosisTitle": "Doctor's diagnosis",
+        "diagnosisNote": "Written by your doctor. It comes before any general information below.",
+        "findingsTitle": "Things to check with your doctor or pharmacist",
+        "noFindings": "Our checks found nothing to point out.",
+        "checksNote": "Our checks use a short list only. No warning does not mean the medicines are safe together.",
+        "profileNote": "Allergy and pregnancy checks use the health profile in Settings.",
+        "relationsTitle": "Report and prescription together",
+        "explanationTitle": "Explanation",
+        "writing": "Writing the explanation…",
+        "sourceAi": "Written by AI only from the checked results above; it is not allowed to add medical facts.",
+        "sourceTemplate": "Standard explanation (AI was not used).",
+        "sourceFallback": "Standard explanation (the AI text did not pass our safety check, so it was not shown).",
+        "disclaimer": "This explains your papers; it is not a diagnosis. Do not stop or change any medicine on your own.",
+        "startOver": "Start again"
+      },
+      "findings": {
+        "duplicateIngredient": "{brands} all contain {ingredient}. Taking them together may mean a double dose. Ask your doctor or pharmacist; do not stop on your own.",
+        "allergy": "{brand} may not suit you: your profile lists an allergy to “{allergy}”. Ask your doctor or pharmacist; do not stop on your own.",
+        "pregnancy": "{brand} has pregnancy category {category} in the medicine database, which means it may not be suitable in pregnancy. Ask your doctor; do not stop on your own.",
+        "notInDatabase": "{brand} was not found in the medicine list, so it was not checked.",
+        "interaction": "{a} and {b}: {text} Ask your doctor or pharmacist; do not stop on your own."
+      },
+      "interactions": {
+        "anticoagulantNsaid": "taken together, these may raise the risk of bleeding.",
+        "twoNsaids": "two pain medicines of the same kind (NSAIDs) together may raise the risk of stomach and kidney problems.",
+        "clopidogrelPpi": "the stomach medicine may make the blood-thinning medicine work less well.",
+        "pde5Nitrate": "together these may cause a dangerous drop in blood pressure.",
+        "methotrexateCotrimoxazole": "together these may cause serious side effects.",
+        "statinMacrolide": "together these may raise the risk of muscle problems.",
+        "potassiumRaising": "together these may raise potassium in the blood.",
+        "tramadolSsri": "together these may cause a rare but serious reaction (serotonin syndrome).",
+        "quinoloneMinerals": "the minerals may make the antibiotic work less well if taken at the same time. Ask your pharmacist about timing."
+      },
+      "severity": {
+        "avoid": "Important",
+        "caution": "Check"
+      },
+      "relations": {
+        "related": "{brands} is commonly used when {test} is {status, select, high {high} other {low}}.",
+        "doesNotFit": "{test} is {status, select, high {high} other {low}}, and {brands} usually {effect, select, lowers {lowers} raises {raises} other {affects}} it. This does not fit. Ask your doctor; do not stop on your own.",
+        "noLinkedMedicine": "{test} is {status, select, high {high} other {low}}, and no medicine on this prescription is commonly linked to it. Ask your doctor; do not stop on your own."
+      },
+      "template": {
+        "diagnosis": "Your doctor wrote this diagnosis: {diagnosis}. It comes before the general information below.",
+        "lowGlucose": "A blood sugar value is below the safe level. If the person feels unwell, give something sweet now and call 999 if needed.",
+        "valueOut": "{test} is {value} {unit}, which is {status, select, high {above} other {below}} the {source, select, fallback {usual} other {printed}} range ({range}).",
+        "valuesNormal": "The other values found are within their ranges.",
+        "noReportIssues": "All values found on the report are within their ranges.",
+        "medicine": "{brand} contains {generic}.",
+        "medicineUnknown": "{brand} was not found in the medicine list.",
+        "closing": "This is general information from your papers, not a diagnosis. Ask your doctor or pharmacist about anything that worries you, and do not stop or change any medicine on your own.",
+        "valueFlag": "{test} is {value} {unit}, marked {status, select, high {high} other {low}} on the report."
+      },
+      "provider": {
+        "anthropic": "Anthropic Claude",
+        "gemini": "Google Gemini",
+        "none": "AI service"
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "glucoseUnit": "Blood glucose unit",
+    "mmol": "mmol/L",
+    "mgdl": "mg/dL",
+    "demoMode": "Demo mode",
+    "demoModeHint": "Loads sample images so the full flow can be shown without real data.",
+    "on": "On",
+    "off": "Off",
+    "dataTitle": "Your data",
+    "dataHint": "All your data is stored only on this phone.",
+    "deleteAll": "Delete all my data",
+    "deleteConfirm": "Delete all your data from this phone? This cannot be undone.",
+    "deleteDone": "All your data has been deleted.",
+    "profile": {
+      "title": "Health profile (for medicine checks)",
+      "hint": "Stored only on this phone. Used to flag allergies and pregnancy when checking a prescription.",
+      "allergies": "Allergies",
+      "allergiesHint": "Separate with commas, e.g. penicillin, sulfa, Napa",
+      "pregnant": "I am pregnant",
+      "save": "Save profile",
+      "saved": "Saved"
+    }
+  },
+  "about": {
+    "title": "About Nirapod",
+    "body": "Nirapod is a free, bilingual health helper for people in Bangladesh. It works on your phone, and most features work without internet.",
+    "guide": "Nirapod gives guidance only. It does not diagnose and does not replace a doctor.",
+    "privacy": "Your data stays on your phone. Skin photos never leave the device.",
+    "consultation": "Online doctor consultation",
+    "comingSoon": "Coming soon (Premium)",
+    "version": "Version {version}",
+    "ai": {
+      "title": "How Nirapod's AI works",
+      "intro": "Each answer passes through these steps. Photos are checked on your phone, and every fact comes from verified data and fixed safety rules.",
+      "diagram": "Diagram: photo or text, then AI on the phone, then verified data and safety rules, then a language model that only rephrases verified facts, then your signal or explanation.",
+      "steps": {
+        "input": {
+          "title": "Photo or text",
+          "line1": "plate, skin, medicine pack,",
+          "line2": "report or prescription"
+        },
+        "device": {
+          "title": "AI on your phone",
+          "line1": "food segmentation · skin screening",
+          "line2": "printed-text OCR · works offline"
+        },
+        "verified": {
+          "title": "Verified data + safety rules",
+          "line1": "medicine database · nutrition table",
+          "line2": "fixed rules for medicines and sugar"
+        },
+        "llm": {
+          "title": "Language model (optional)",
+          "line1": "only rephrases verified facts",
+          "line2": "checked before it is shown"
+        },
+        "result": {
+          "title": "Your signal or explanation",
+          "line1": "green / amber / red, or plain words",
+          "line2": "in Bangla or English"
+        }
+      },
+      "modelsTitle": "Our models",
+      "models": {
+        "food": "Food model: YOLO11n-seg, recognises {classes, number} Bangladeshi foods.",
+        "accuracy": "Mask mAP50 {map, number} on the PUST test split (prototype accuracy). Rice is still the hardest food, so the app always asks you to check the plate.",
+        "speed": "Runs on the phone in about {seconds, number} seconds; photos are not uploaded.",
+        "medicines": "Medicine database of {products, number} products, used for checks and cheaper same-medicine brands.",
+        "learning": "Personal learning: after your 2-hour sugar readings, the meal signal adapts to you.",
+        "skin": "Skin screening model: coming in the next phase."
+      },
+      "scaleTitle": "Built for Bangladesh, designed to scale",
+      "scale": {
+        "bangla": "Bangla first: every screen in Bangla and English, Bangla by default.",
+        "phones": "Works on low-cost phones and without internet for on-device checks.",
+        "retrain": "The same design can be retrained with another country's foods, medicines and language: swap the model, the nutrition table, the medicine list and the language file."
+      },
+      "safetyTitle": "Safety",
+      "safety": {
+        "guide": "Guides, never diagnoses: we say “may” and “possible”, and show how sure the AI is.",
+        "medicine": "Never changes your medicine: no advice to stop, start or change a medicine or insulin dose.",
+        "photos": "Photos stay on your phone: skin photos are never uploaded, and the top of a prescription (name, phone) is cut off before reading.",
+        "emergency": "Emergency help is always free and one tap away."
+      },
+      "llmTitle": "Which AI service reads handwriting",
+      "llm": "Handwritten prescriptions are read, and explanations reworded, by one language model on our server: Anthropic Claude or Google Gemini, whichever this copy of the app is set up with. Before sending, the top of the photo (name, phone, address) is cut off and you are asked first. Nothing is stored.",
+      "llmCurrent": "This copy uses: {provider}.",
+      "llmNone": "This copy has no AI service set up: medicines are typed with suggestions from the medicine list, or found on the phone from a printed prescription, and explanations use a fixed template.",
+      "llmChecking": "Checking which AI service is set up…"
+    },
+    "familyTitle": "Family Plan (Premium idea)",
+    "family": "For children who live away from their parents: daily check-ins, reminders in their own voice, refill and emergency alerts. It is a preview and not live yet; sharing will be opt-in by the parent and end-to-end encrypted.",
+    "familyLink": "See the Family Plan preview",
+    "mcpTitle": "Nirapod data for other AI assistants (MCP)",
+    "mcp": "Nirapod also offers its checked medicine list, cheaper same-generic brands, duplicate-medicine check, food carbohydrates and expiry check to other AI assistants through a read-only Model Context Protocol server. It shares only public reference data — never your data — and follows the same safety rules.",
+    "mcpMore": "Two more read-only MCP servers share Nirapod's emergency rules (danger signs, low blood sugar first, nearby hospitals) and its lab report ranges (low, normal or high, explained without a diagnosis)."
+  },
+  "common": {
+    "comingSoon": "Coming soon"
+  },
+  "family": {
+    "title": "Family Plan",
+    "premium": "Premium · preview",
+    "headline": "Stay close to your parents' health, even from far away.",
+    "intro": "Our main Premium idea, for children who live away from their parents. This page shows what we are building. Nothing on it works yet: no sharing, no sync and no payment.",
+    "featuresTitle": "What the Family Plan will do",
+    "status": {
+      "progress": "In progress",
+      "soon": "Coming soon"
+    },
+    "open": "See preview",
+    "features": {
+      "checkin": {
+        "title": "“I'm fine today” check-in",
+        "desc": "The parent taps one big button each morning; the child sees a green tick, or a gentle alert if there is no check-in by a chosen time."
+      },
+      "voice": {
+        "title": "Reminders in your own voice",
+        "desc": "The child records “Amma, time for your medicine”, and the reminder plays that voice."
+      },
+      "remote": {
+        "title": "Remote setup and simple mode",
+        "desc": "The child sets up medicines and reminders from their own phone; parents get large buttons, large text and read-aloud."
+      },
+      "refill": {
+        "title": "Medicine refill alerts",
+        "desc": "The app tracks how much medicine is left and alerts the child 5 days before it runs out, with pharmacy ordering paid from abroad."
+      },
+      "emergency": {
+        "title": "Emergency alerts to family",
+        "desc": "When the parent calls 999 or has low sugar, family members get an instant alert with location and nearby hospitals."
+      },
+      "plate": {
+        "title": "Plate sharing with encouragement",
+        "desc": "The child sees the parent's meal signal and sends a one-tap note of encouragement."
+      },
+      "visit": {
+        "title": "After-visit summary",
+        "desc": "When a new prescription is scanned, the child sees what changed (added or removed medicines), with no advice."
+      },
+      "story": {
+        "title": "Monthly health story",
+        "desc": "A simple monthly summary for the child (doses taken, green plates, low readings), with a short note from a nutritionist."
+      }
+    },
+    "preview": {
+      "label": "Preview — sample, not live yet",
+      "parent": "Parent's phone",
+      "child": "Child's phone",
+      "close": "Close preview",
+      "note": "Sample data drawn for this preview. Nothing is sent, shared or saved."
+    },
+    "sample": {
+      "parentName": "Amma",
+      "childName": "Rafi",
+      "checkin": {
+        "button": "I'm fine today",
+        "done": "Thank you, Amma. Rafi will see it.",
+        "amma": "Amma checked in at 8:12 am",
+        "abba": "Abba: no check-in yet (chosen time 10:00 am)",
+        "gentle": "Maybe give a call."
+      },
+      "voice": {
+        "record": "Recording your voice",
+        "phrase": "“Amma, time for your medicine”",
+        "length": "0:04",
+        "save": "Use for 8:00 pm reminder",
+        "reminder": "8:00 pm · Metformin 500 mg",
+        "from": "Voice from Rafi",
+        "play": "Play"
+      },
+      "remote": {
+        "setting": "Setting up for Amma",
+        "line": "Metformin 500 mg · 1+0+1 · after meals",
+        "asWritten": "As written on the prescription",
+        "addReminder": "Add reminder",
+        "next": "Next medicine",
+        "nextLine": "Metformin · 8:00 pm",
+        "taken": "Taken",
+        "readAloud": "Read aloud"
+      },
+      "refill": {
+        "left": "Metformin: about 5 days left",
+        "order": "Order from a pharmacy",
+        "notYet": "Payment not available yet",
+        "parent": "Your medicine is running low. Rafi has been told."
+      },
+      "emergency": {
+        "calling": "Calling 999…",
+        "low": "Low sugar: 3.2 mmol/L",
+        "lowHelp": "Take something sweet now.",
+        "alert": "Amma called 999 at 9:41 pm",
+        "where": "Near Mirpur 10, Dhaka",
+        "hospitals": "Nearby hospitals: 3 within 2 km",
+        "call": "Call Amma"
+      },
+      "plate": {
+        "meal": "Lunch: rice, dal, vegetables",
+        "green": "Green",
+        "child": "Amma's lunch",
+        "cheer1": "Well done, Amma!",
+        "cheer2": "Proud of you",
+        "sent": "One tap sends a note"
+      },
+      "visit": {
+        "new": "New prescription scanned · 12 Nov",
+        "added": "Added",
+        "addedLine": "Amlodipine 5 mg",
+        "removed": "Removed",
+        "removedLine": "Losartan 50 mg",
+        "same": "Unchanged: Metformin 500 mg",
+        "ask": "Questions? Ask the doctor or pharmacist.",
+        "parent": "Prescription confirmed and saved. Rafi will see what changed."
+      },
+      "story": {
+        "month": "Amma's October",
+        "doses": "Doses taken",
+        "dosesValue": "54 of 60",
+        "plates": "Green plates",
+        "platesValue": "18",
+        "lows": "Low readings",
+        "lowsValue": "1",
+        "nutritionist": "Note from a nutritionist",
+        "nutritionistNote": "More vegetables at dinner this month. Keep it up!",
+        "parent": "Your month: 18 green plates. Rafi sends love."
+      }
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "Family sharing will be opt-in by the parent and end-to-end encrypted. Free users' data never leaves the phone. Skin photos are never shared."
+    },
+    "price": {
+      "line": "Planned price: about BDT 99–149 per month",
+      "notYet": "Not available yet",
+      "button": "Coming soon"
+    },
+    "free": "Skin screening, Medicine Safety and Emergency are free. In the Diabetes Companion, the plate signal, blood sugar entry and low-sugar help stay free after the trial.",
+    "homeCard": {
+      "title": "Family Plan",
+      "desc": "For children who live away from their parents — Family Plan, coming soon",
+      "badge": "Coming soon"
+    },
+    "moreLink": "Family Plan (preview)",
+    "moreDesc": "Our main Premium idea: help your parents from far away. Not live yet."
+  },
+  "assistant": {
+    "title": "Nirapod Assistant",
+    "intro": "Ask about a medicine, or attach a photo of a medicine pack, prescription or lab report. Answers come from our checked medicine database and safety rules.",
+    "placeholder": "Type your question…",
+    "send": "Send",
+    "attach": "Attach a photo",
+    "attachTitle": "What is in the photo?",
+    "attachKind": {
+      "pack": "Medicine pack",
+      "prescription": "Prescription",
+      "report": "Lab report"
+    },
+    "skinNote": "Skin photos are not accepted in chat. Use Skin Screening, which keeps the photo on your phone.",
+    "cancel": "Cancel",
+    "consent": "The photo will be sent to an AI service to read it. Names and phone numbers are removed first, and nothing is stored.",
+    "consentContinue": "Continue",
+    "consentLocal": "Read on this phone instead",
+    "reportLocal": "A lab report is read on this phone; the photo is not sent.",
+    "clear": "Clear chat",
+    "cleared": "Chat cleared.",
+    "historyNote": "This chat is saved only on this phone.",
+    "thinking": "Checking…",
+    "readingPhoto": "Reading the photo…",
+    "disclaimer": "Information only, not medical advice",
+    "you": "You",
+    "assistantName": "Nirapod",
+    "photoSent": "Photo: {kind}",
+    "starters": {
+      "what": "What is this medicine?",
+      "expiry": "When does it expire?",
+      "report": "Explain my report",
+      "cheaper": "Cheaper alternative?"
+    },
+    "starterHint": {
+      "photo": "Attach a photo of the pack, or type its name.",
+      "report": "Attach a photo of your lab report.",
+      "cheaper": "Type the medicine name, or attach a photo of the pack."
+    },
+    "aiUnavailable": "The AI assistant is unavailable right now. You can still use the checks directly:",
+    "aiOff": "AI answers are not set up on this app. The assistant answers from the medicine database only.",
+    "aiReading": "AI reading unavailable right now — read on the phone instead",
+    "links": {
+      "scan": "Scan a medicine pack",
+      "explain": "Report and prescription",
+      "emergency": "Emergency 999",
+      "skin": "Skin screening"
+    },
+    "error": "Something went wrong. Please try again.",
+    "offline": "No internet connection. Answers need internet; the scan screens still work on the phone.",
+    "unreadable": "We couldn't read this photo. Try a clearer photo or type the name.",
+    "cards": {
+      "emergencyTitle": "This may be an emergency",
+      "emergencyCall": "Call 999 now",
+      "emergencyLow": "If the person is awake, give something sweet now (juice, sugar or glucose). Do not give food or drink if they are not awake.",
+      "emergencyOpen": "Open Emergency",
+      "refusalTitle": "I can't help with that",
+      "medicineTitle": "From our medicine list",
+      "generic": "Generic",
+      "strengthForm": "Strength and form",
+      "manufacturer": "Manufacturer",
+      "usedFor": "Commonly used for",
+      "genericOnly": "Generic name (no brand chosen)",
+      "alternativesTitle": "Same generic, strength and form",
+      "cheaper": "cheaper",
+      "notComparable": "Prices cannot be compared for this medicine.",
+      "pharmacist": "Confirm with your pharmacist.",
+      "duplicatesTitle": "Same medicine twice?",
+      "duplicatesNone": "No medicine appears twice among: {list}.",
+      "expiryTitle": "Expiry",
+      "notFoundTitle": "Not in our medicine list",
+      "reportTitle": "Your report",
+      "sourcesTitle": "Sources (web)",
+      "sourcesNote": "Our medicine database wins if these sources say something different.",
+      "unsureTitle": "Not sure",
+      "packTitle": "Medicine pack",
+      "pickTitle": "Not sure which medicine this is — choose one",
+      "prescriptionTitle": "Prescription — check each line",
+      "confirmLine": "Correct",
+      "removeLine": "Remove",
+      "confirmed": "Confirmed",
+      "rxNote": "Read from handwriting. Confirm only the lines that match the prescription."
+    },
+    "answers": {
+      "emergency": "This may be an emergency. Call 999 now. Nirapod cannot help with emergencies in chat.",
+      "emergencyLow": "Low blood sugar can be an emergency. If the person is awake, give something sweet now. Call 999 if they are confused, very drowsy or not getting better.",
+      "refuse": {
+        "dose": "I can't advise on doses, or on starting, stopping or changing any medicine or insulin. Ask your doctor or pharmacist; do not stop on your own.",
+        "diagnosis": "I can't diagnose illnesses. Please see a doctor. I can explain a report or a medicine.",
+        "authenticity": "Nirapod does not judge whether a medicine is real; it only lists suspicious signs on the pack. Scan the pack, and show it to your pharmacist.",
+        "skin": "Skin photos are not accepted in chat. Use Skin Screening, which keeps the photo on your phone."
+      },
+      "medicine": "{brand} ({generic}, {strength}, {form}) is in our medicine list.",
+      "genericOnly": "{generic} is a generic name in our medicine list.",
+      "usedFor": "Commonly used for: {use}",
+      "alternatives": "Brands with the same generic, strength and form as {brand} that cost less: {list}.",
+      "noCheaper": "No cheaper brand with the same generic, strength and form as {brand} was found.",
+      "notComparable": "Prices for {brand} cannot be compared.",
+      "pharmacist": "Confirm with your pharmacist.",
+      "duplicates": "The same medicine may appear twice: {list}. Ask your doctor or pharmacist; do not stop on your own.",
+      "noDuplicates": "No medicine appears twice.",
+      "expiry": {
+        "expired": "Expired ({date}). Do not use it without asking your pharmacist.",
+        "expiresSoon": "Expires within 3 months ({date}).",
+        "ok": "OK until {date}."
+      },
+      "expiryUnknown": "Expiry date not readable — please check the pack, or send a photo of the side with the EXP date.",
+      "notFound": "I couldn't find “{query}” in our medicine list. Please check the spelling or ask your pharmacist.",
+      "unsure": "I'm not sure. Please ask a doctor or pharmacist. You can also send a photo of the pack or report."
+    }
+  },
+  "mcp": {
+    "emergency": {
+      "noSign": "No danger sign from Nirapod's checklist was found in this description. If the person seems seriously unwell, or you are not sure, call 999.",
+      "matched": "Possible danger signs:",
+      "lowBelow": "Blood sugar {value} is below the low-sugar level ({mmol} mmol/L, {mgdl} mg/dL).",
+      "notLow": "Blood sugar {value} is not below the low-sugar level ({mmol} mmol/L, {mgdl} mg/dL).",
+      "usualRange": "For a {when, select, fasting {fasting} after_meal {2-hour after-meal} other {random}} test the usual range is {range}; this value is {status, select, high {above it} low {below it} other {within it}}.",
+      "highNote": "A high value may need attention. Talk to your doctor about your targets. Ask your doctor or pharmacist; do not stop on your own.",
+      "implausible": "{value} is outside what a glucose meter usually shows. Please check the number and the unit.",
+      "hospitals": "Hospitals near this location on Google Maps: {url}",
+      "hospitalsNote": "In an emergency, call 999 first. The location is used only to make this link; it is not stored or logged.",
+      "info": "Information only, not medical advice. Nirapod does not diagnose."
+    },
+    "lab": {
+      "unknownTest": "“{name}” is not one of the tests Nirapod knows. Use list_supported_tests to see them, or ask the lab or your doctor.",
+      "noRange": "Nirapod has no reference range for {test} in {unit}. Supported units: {units}. Please use the range printed on the report.",
+      "value": "{test} {value} {unit}: {status, select, high {above} low {below} other {within}} the usual range ({range}).",
+      "printedWins": "Labs differ: if the report prints its own reference range, that range wins.",
+      "closing": "This is general information, not a diagnosis. Only a doctor can say what it means for you. Ask your doctor or pharmacist; do not stop or change any medicine on your own.",
+      "normal": "A value within the usual range is common and may need no action, but your doctor looks at all results together.",
+      "lowGlucose": "Low blood sugar: if the person feels unwell, give something sweet now (juice, sugar or glucose) and call 999 if needed.",
+      "meaning": {
+        "fasting_glucose": {
+          "high": "A high fasting blood sugar may be a sign of diabetes or of diabetes that is not well controlled.",
+          "low": "A low blood sugar can be dangerous and needs attention now."
+        },
+        "random_glucose": {
+          "high": "A high random blood sugar may be a sign of diabetes or of diabetes that is not well controlled.",
+          "low": "A low blood sugar can be dangerous and needs attention now."
+        },
+        "after_meal_glucose": {
+          "high": "A high blood sugar after a meal may be a sign of diabetes or of diabetes that is not well controlled.",
+          "low": "A low blood sugar can be dangerous and needs attention now."
+        },
+        "hba1c": {
+          "high": "HbA1c shows average blood sugar over about 2 to 3 months; a high value may mean blood sugar has often been high.",
+          "low": "A low HbA1c is unusual; it may be linked to blood conditions and is worth asking the doctor about."
+        },
+        "hemoglobin": {
+          "high": "A high haemoglobin may be seen with dehydration, smoking or some blood conditions.",
+          "low": "A low haemoglobin may be a sign of anaemia, which has many possible causes."
+        },
+        "total_cholesterol": {
+          "high": "A high cholesterol may raise the risk of heart disease over time."
+        },
+        "ldl": {
+          "high": "A high LDL (\"bad\") cholesterol may raise the risk of heart disease over time."
+        },
+        "hdl": {
+          "low": "A low HDL (\"good\") cholesterol may raise the risk of heart disease over time."
+        },
+        "triglycerides": {
+          "high": "High triglycerides may be linked to diet, diabetes or heart risk."
+        },
+        "creatinine": {
+          "high": "A high creatinine may be a sign that the kidneys are not working as well as usual.",
+          "low": "A low creatinine is often linked to low muscle mass and is usually less worrying."
+        },
+        "alt": {
+          "high": "A high SGPT (ALT) may be a sign of stress or inflammation in the liver."
+        },
+        "ast": {
+          "high": "A high SGOT (AST) may be a sign of stress in the liver or muscles."
+        },
+        "tsh": {
+          "high": "A high TSH may be a sign of an underactive thyroid.",
+          "low": "A low TSH may be a sign of an overactive thyroid."
+        },
+        "uric_acid": {
+          "high": "A high uric acid may be linked to gout or kidney stones.",
+          "low": "A low uric acid is usually not a concern."
+        },
+        "potassium": {
+          "high": "A high potassium can affect the heart and may need prompt attention.",
+          "low": "A low potassium can cause weakness and may need attention."
+        },
+        "sodium": {
+          "high": "A high sodium may be a sign of dehydration.",
+          "low": "A low sodium may cause tiredness or confusion and may need attention."
+        },
+        "platelets": {
+          "high": "A high platelet count may be seen with infection, inflammation or blood conditions.",
+          "low": "A low platelet count may raise the risk of bleeding, for example in dengue."
+        },
+        "wbc": {
+          "high": "A high white cell count may be a sign of infection or inflammation.",
+          "low": "A low white cell count may make infections more likely."
+        }
+      },
+      "source": "Fallback adult reference range from config/report-ranges.ts (needs clinician review). It ignores sex, age and pregnancy."
+    }
+  }
+}
